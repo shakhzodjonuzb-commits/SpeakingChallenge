@@ -2,5 +2,5 @@
 <resources>
     <string name="app_name">SpeakingChallenge</string>
     <!-- Demo convenience only: this key can be extracted from the APK. -->
-    <string name="gemini_api_key" translatable="false">PASTE_YOUR_GEMINI_API_KEY_HERE</string>
+    <string name="gemini_api_key" translatable="false">Ab8RN6JWT4xUZSPQ5SLkjWV2SWDbgpbA7cl-FR9ejPDwIpGj_Q</string>
 </resources>
